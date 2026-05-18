@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.logo-area h1 {
+    color: #4d6846;
+    font-size: 50px;
+}
+
+.logo-area p {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #666;
+}
+
+.deskripsi {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* Navbar */
+nav {
+    background-color: #4d6846;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #d8f3c3;
+}
+
+/* Layout */
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Content */
+.content {
+    flex: 3;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #4d6846;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Menu Box */
+.menu-box {
+    background-color: #f8f8f8;
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 5px solid #4d6846;
+    border-radius: 5px;
+}
+
+.menu-box h3 {
+    margin-bottom: 8px;
+}
+
+/* Sidebar */
+aside {
+    flex: 1;
+}
+
+.sidebar-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.sidebar-card img {
+    width: 120px;
+    margin: 20px 0;
+}
+
+.sidebar-card h2 {
+    color: #4d6846;
+}
+
+.sidebar-card h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.sidebar-card table {
+    width: 100%;
+    text-align: left;
+}
+
+.sidebar-card td {
+    padding: 8px;
+    vertical-align: top;
+}
+
+/* Footer */
+footer {
+    background-color: #4d6846;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .logo-area h1 {
+        font-size: 35px;
+    }
+}
